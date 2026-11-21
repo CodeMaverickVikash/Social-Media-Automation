@@ -8,6 +8,9 @@
   },
   "scripts": {
     "manager": "node scripts/business-manager-cli.ts",
+    "brand:web": "node brand-web/server.ts --static",
+    "brand:dev": "node brand-web/dev.ts",
+    "brand:build": "cd brand-web && npx vite build",
     "test:manager": "node scripts/test-business-manager.ts",
     "doctor": "node scripts/doctor.ts",
     "sync:antigravity": "node scripts/sync-antigravity.ts",

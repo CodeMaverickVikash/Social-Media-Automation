@@ -38,6 +38,20 @@
 
 You can also describe what you want in your own words and Claude picks the skill.
 
+### Brand Web: manage multiple local brand libraries
+
+[`brand-web/`](brand-web/) is a separate local React workspace for managing brand files and visual assets. It leaves Monavi's existing publishing automation intact while allowing you to create a folder for another brand.
+
+- **Monavi** opens its existing `brand/`, `assets/models/`, and `assets/photos/` library.
+- **New brands** are created in `brands/<brand-id>/` with their own `brand.json` and `assets/` folder.
+- Use **Brand details** to edit the brand JSON and **Asset library** to upload logos, images, videos, and fonts (up to 25 MB each).
+- The app only binds to `127.0.0.1`; it neither publishes content nor sends assets to an external service.
+
+The web app can be launched directly from the root project:
+- **`npm run brand:web`**: opens the built production app locally on `http://127.0.0.1:4011`.
+- **`npm run brand:dev`**: launches the live Vite development server on `http://localhost:5173`.
+- **`npm run brand:build`**: builds the React production bundle in `brand-web/dist/`.
+
 **Prefer Google Antigravity?** The same commands work there. Open this folder in Antigravity and type the same `/skill-name`. See **[docs/ANTIGRAVITY.md](docs/ANTIGRAVITY.md)**.
 
 ### A normal week: 3 steps

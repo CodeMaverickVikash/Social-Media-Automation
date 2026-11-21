@@ -1,0 +1,51 @@
+{
+  "name": "Virasat Couture",
+  "wordmark": "VIRASAT COUTURE",
+  "tagline": "Luxury craftsmanship, bespoke tailoring, timeless design.",
+  "category": "Luxury Indian Bridal & Ethnic Wear",
+  "market": "India",
+  "colors": {
+    "core": {
+      "ink": {
+        "hex": "#1C1613",
+        "role": "Deep Espresso"
+      },
+      "canvas": {
+        "hex": "#FAF7F2",
+        "role": "Warm Silk Ivory"
+      },
+      "accent": {
+        "hex": "#B8860B",
+        "role": "Royal Zari Gold"
+      },
+      "velvet": {
+        "hex": "#800020",
+        "role": "Crimson Velvet"
+      }
+    }
+  },
+  "typography": {
+    "heading": {
+      "family": "Playfair Display, Georgia, serif"
+    },
+    "body": {
+      "family": "Montserrat, Arial, sans-serif"
+    }
+  },
+  "contact": {
+    "instagram": "@virasat-couture",
+    "whatsapp": "+91 98765 43210",
+    "location": "New Delhi, India"
+  },
+  "products": {
+    "signature-collection": {
+      "name": "Virasat Couture Signature Edit",
+      "category": "Festive & Formal",
+      "fabrics": [
+        "Raw Silk",
+        "Banarasi Brocade",
+        "Chanderi"
+      ]
+    }
+  }
+}
